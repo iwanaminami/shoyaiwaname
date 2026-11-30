@@ -1,5 +1,5 @@
 side:
-  - view: 51
+  - view: 52
     url: "/"
   - view: 44
     url: "/2020/01/27/ex-rideontheway.html"
@@ -11,7 +11,7 @@ side:
     url: "/2021/05/18/image-compression-word.html"
   - view: 11
     url: "/2020/01/23/sfc-judge.html"
+  - view: 7
+    url: "/2020/01/07/adobe-activate-problem.html"
   - view: 6
     url: "/2019/12/16/googleform-answers.html"
-  - view: 6
-    url: "/2020/01/07/adobe-activate-problem.html"
