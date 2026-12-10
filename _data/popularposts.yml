@@ -1,9 +1,9 @@
 side:
-  - view: 84
+  - view: 85
     url: "/"
   - view: 53
     url: "/2020/01/27/ex-rideontheway.html"
-  - view: 40
+  - view: 42
     url: "/2020/10/01/googlepassword.html"
   - view: 19
     url: "/2021/05/18/image-compression-word.html"
