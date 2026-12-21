@@ -1,7 +1,7 @@
 side:
-  - view: 115
+  - view: 116
     url: "/"
-  - view: 46
+  - view: 47
     url: "/2020/01/27/ex-rideontheway.html"
   - view: 19
     url: "/2020/01/23/sfc-judge.html"
