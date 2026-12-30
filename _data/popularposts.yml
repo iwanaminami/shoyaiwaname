@@ -1,7 +1,7 @@
 side:
-  - view: 130
+  - view: 131
     url: "/"
-  - view: 42
+  - view: 43
     url: "/2020/01/27/ex-rideontheway.html"
   - view: 20
     url: "/2020/10/01/googlepassword.html"
